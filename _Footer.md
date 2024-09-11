@@ -1,0 +1,1 @@
+### &copy; Banco Tads-UFPR 2024
